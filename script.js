@@ -12,7 +12,7 @@ const musica = document.getElementById("musica");
 ========================================= */
 
 const linkInvitacion =
-    "https://casaserena98.github.io/invitacionquincea-erovalentina/";
+    "https://casaserena98.github.io/Invitacionjorge-ana-/";
 
 
 /* =========================================
